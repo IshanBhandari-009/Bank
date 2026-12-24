@@ -1,6 +1,6 @@
 # Bank
 
-A simple Java console banking application.
+A Java console banking application.
 
 ## Run
 
